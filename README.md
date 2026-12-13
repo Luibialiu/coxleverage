@@ -20,7 +20,7 @@ never the association between exposure and death. The package complements, and d
 From GitHub:
 
 ```bash
-pip install "git+https://github.com/YOUR-GITHUB-NAME/coxleverage.git@v0.1.0"
+pip install "git+https://github.com/Luibialiu/coxleverage.git@v0.1.0"
 ```
 
 From a local copy of the repository:

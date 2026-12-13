@@ -7,7 +7,7 @@ authors:
 version: 0.1.0
 date-released: "2026-12-13"
 license: MIT
-repository-code: "https://github.com/YOUR-GITHUB-NAME/coxleverage"
+repository-code: "https://github.com/Luibialiu/coxleverage"
 keywords:
   - epidemiology
   - Cox model
