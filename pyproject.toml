@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coxleverage"
+version = "0.1.0"
+description = "Leverage and support diagnostics for exposure-response Cox analyses: extreme-group leverage and trimming sufficiency, and a data-supported low-exposure counterfactual (P5-LESB)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "The coxleverage authors" }]
+keywords = ["epidemiology", "Cox model", "survival analysis", "exposure-response", "trimming", "leverage",
+            "counterfactual", "attributable fraction", "air pollution"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = ["numpy>=1.21", "pandas>=1.3", "scipy>=1.7"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/YOUR-GITHUB-NAME/coxleverage"
+Issues = "https://github.com/YOUR-GITHUB-NAME/coxleverage/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+coxleverage = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
